@@ -1,3 +1,5 @@
+![Bannière de J.A.R.V.I.S](docs/banniere.png)
+
 <div align="center">
 
 # J.A.R.V.I.S
